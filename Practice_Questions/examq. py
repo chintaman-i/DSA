@@ -12,7 +12,7 @@ class LinkedList:
     def __init__(self):
         self.head = None
 
-    # 1. Insert a song at the end
+ 
     def insert(self, song_id, song_name):
         new_node = Node(song_id, song_name)
 
