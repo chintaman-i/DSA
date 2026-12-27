@@ -32,11 +32,7 @@ class LinkedList:
         # Attach new node after the last node
         temp.next = new_node
 
-        # YOUR LIKELY MISTAKE:
-        # If you write while temp is not None,
-        # temp becomes None after the last node.
-        # Then temp.next = new_node causes an error.
-        # This could explain why your third insertion failed.
+ 
 
     # 2. Insert a song at any position (1-based position)
     def insert_position(self, song_id, song_name, position):

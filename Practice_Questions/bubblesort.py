@@ -144,9 +144,15 @@ import re
 # print(re.findall(r'\b[A-Za-Z]',text))
 # print(re.findall(r'\d+',text))
 
-text = "I like Apple, Mango and Banana"
+# text = "I like Apple, Mango and Banana"
 
-pattern = r"Apple|Mango"
+# pattern = r"Apple|Mango"
 
-print(re.findall(pattern, text))
+# print(re.findall(pattern, text))
+
+text = "I like Python and Java. Python is easy."
+pattern=r"Python|Java"
+print(re.findall(pattern,text))
+
+print(re.findall(r"\bPython\b",text))
 
